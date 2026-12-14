@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="space_void">#05060A</color>
+    <color name="hud_pill">#CC14161D</color>
+    <color name="hud_white">#FFFFFFFF</color>
+    <color name="hud_muted">#99B8C4D8</color>
+    <color name="hud_gold">#FFFFC966</color>
+</resources>
