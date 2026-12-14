@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 FioRed OS - Created by Fioren (Leshoraa) -->
 <resources>
-    <color name="space_void">#05060A</color>
-    <color name="hud_pill">#CC14161D</color>
-    <color name="hud_white">#FFFFFFFF</color>
-    <color name="hud_muted">#99B8C4D8</color>
-    <color name="hud_gold">#FFFFC966</color>
+    <color name="space_void">#FF0A0A0A</color>
+    <color name="fiored_obsidian">#FF0E0E10</color>
+    <color name="fiored_surface">#FF18181B</color>
+    <color name="fiored_surface_alpha">#E618181B</color>
+    <color name="fiored_surface_elevated">#FF222226</color>
+    <color name="fiored_muted">#FF8E8E94</color>
+    <color name="fiored_white">#FFFFFFFF</color>
+    <color name="fiored_black">#FF0A0A0A</color>
+    <color name="fiored_divider">#26FFFFFF</color>
 </resources>

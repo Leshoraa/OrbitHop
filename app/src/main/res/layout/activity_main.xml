@@ -11,25 +11,25 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent" />
 
-    <!-- Top Score HUD -->
+    <!-- Top Monochrome FioRed Header HUD -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_gravity="top"
         android:gravity="center_vertical"
         android:orientation="horizontal"
-        android:paddingStart="18dp"
-        android:paddingTop="18dp"
-        android:paddingEnd="18dp">
+        android:paddingStart="16dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="16dp">
 
         <LinearLayout
             android:layout_width="wrap_content"
-            android:layout_height="38dp"
+            android:layout_height="36dp"
             android:background="@drawable/bg_hud_pill"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="16dp"
-            android:paddingEnd="16dp">
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp">
 
             <TextView
                 android:id="@+id/tv_score"
@@ -37,16 +37,16 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="monospace"
                 android:text="0"
-                android:textColor="@color/hud_white"
-                android:textSize="17sp"
+                android:textColor="@color/fiored_white"
+                android:textSize="15sp"
                 android:textStyle="bold" />
 
             <View
                 android:layout_width="1dp"
-                android:layout_height="14dp"
-                android:layout_marginStart="12dp"
-                android:layout_marginEnd="12dp"
-                android:background="#33FFFFFF" />
+                android:layout_height="12dp"
+                android:layout_marginStart="11dp"
+                android:layout_marginEnd="11dp"
+                android:background="@color/fiored_divider" />
 
             <TextView
                 android:id="@+id/tv_best"
@@ -54,7 +54,7 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="monospace"
                 android:text="BEST 0"
-                android:textColor="@color/hud_muted"
+                android:textColor="@color/fiored_muted"
                 android:textSize="11sp"
                 android:textStyle="bold" />
         </LinearLayout>
@@ -67,26 +67,27 @@
         <TextView
             android:id="@+id/tv_banner"
             android:layout_width="wrap_content"
-            android:layout_height="34dp"
+            android:layout_height="36dp"
             android:alpha="0"
             android:background="@drawable/bg_hud_pill"
+            android:fontFamily="monospace"
             android:gravity="center"
             android:paddingStart="14dp"
             android:paddingEnd="14dp"
             android:text="SLINGSHOT"
-            android:textColor="@color/hud_gold"
-            android:textSize="12sp"
+            android:textColor="@color/fiored_white"
+            android:textSize="11sp"
             android:textStyle="bold" />
     </LinearLayout>
 
-    <!-- Relativistic Time Dilation Telemetry -->
+    <!-- Relativistic Time Dilation Telemetry Pill -->
     <TextView
         android:id="@+id/tv_dilation"
         android:layout_width="wrap_content"
-        android:layout_height="26dp"
+        android:layout_height="28dp"
         android:layout_gravity="top|start"
-        android:layout_marginStart="18dp"
-        android:layout_marginTop="62dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="58dp"
         android:alpha="0"
         android:background="@drawable/bg_hud_pill"
         android:fontFamily="monospace"
@@ -94,31 +95,32 @@
         android:paddingStart="12dp"
         android:paddingEnd="12dp"
         android:text="TIME 0.50x • GRAV WELL"
-        android:textColor="@color/hud_gold"
+        android:textColor="@color/fiored_white"
         android:textSize="10sp"
         android:textStyle="bold" />
 
-    <!-- Bottom Charge Bar & Subtle Hint -->
+    <!-- Bottom Charge Bar & Minimal Hint -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|center_horizontal"
         android:gravity="center_horizontal"
         android:orientation="vertical"
-        android:paddingBottom="28dp">
+        android:paddingBottom="26dp">
 
         <FrameLayout
             android:id="@+id/charge_track"
-            android:layout_width="136dp"
+            android:layout_width="132dp"
             android:layout_height="6dp"
             android:alpha="0"
-            android:background="@drawable/bg_hud_pill">
+            android:background="@drawable/bg_hud_pill"
+            android:clipToOutline="true">
 
             <View
                 android:id="@+id/charge_fill"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:background="@color/hud_white"
+                android:background="@color/fiored_white"
                 android:scaleX="0.05" />
         </FrameLayout>
 
@@ -129,63 +131,124 @@
             android:layout_marginTop="10dp"
             android:letterSpacing="0.08"
             android:text="HOLD TO LAUNCH • TILT TO STEER • TAP MID-AIR TO BOOST"
-            android:textColor="@color/hud_muted"
+            android:textColor="@color/fiored_muted"
             android:textSize="10sp"
             android:textStyle="bold" />
     </LinearLayout>
 
-    <!-- Game Over Overlay -->
+    <!-- FioRed Monochrome Game Over Card -->
     <LinearLayout
         android:id="@+id/game_over_card"
-        android:layout_width="268dp"
+        android:layout_width="276dp"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:background="@drawable/bg_hud_card"
         android:gravity="center_horizontal"
         android:orientation="vertical"
-        android:padding="24dp"
+        android:padding="20dp"
         android:visibility="gone">
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:letterSpacing="0.12"
+            android:letterSpacing="0.10"
             android:text="ORBIT LOST"
-            android:textColor="@color/hud_white"
-            android:textSize="20sp"
+            android:textColor="@color/fiored_white"
+            android:textSize="17sp"
             android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tv_over_reason"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
+            android:layout_marginTop="4dp"
             android:text="Lost in deep space"
-            android:textColor="@color/hud_muted"
+            android:textColor="@color/fiored_muted"
             android:textSize="12sp" />
 
-        <TextView
-            android:id="@+id/tv_over_score"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:fontFamily="monospace"
-            android:text="SCORE 0"
-            android:textColor="@color/hud_gold"
-            android:textSize="16sp"
-            android:textStyle="bold" />
+            android:background="@drawable/bg_stat_box"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:letterSpacing="0.08"
+                    android:text="SCORE"
+                    android:textColor="@color/fiored_muted"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_over_score"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="monospace"
+                    android:text="0"
+                    android:textColor="@color/fiored_white"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="28dp"
+                android:background="@color/fiored_divider" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:letterSpacing="0.08"
+                    android:text="BEST"
+                    android:textColor="@color/fiored_muted"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_over_best"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="monospace"
+                    android:text="0"
+                    android:textColor="@color/fiored_white"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
 
         <TextView
             android:id="@+id/btn_restart"
             android:layout_width="match_parent"
-            android:layout_height="44dp"
-            android:layout_marginTop="20dp"
-            android:background="@drawable/bg_hud_pill"
+            android:layout_height="42dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_pill_white"
             android:gravity="center"
             android:letterSpacing="0.08"
             android:text="PLAY AGAIN"
-            android:textColor="@color/hud_white"
-            android:textSize="13sp"
+            android:textColor="@color/fiored_black"
+            android:textSize="12sp"
             android:textStyle="bold" />
     </LinearLayout>
 

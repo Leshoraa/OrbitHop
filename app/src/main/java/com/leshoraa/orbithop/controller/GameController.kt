@@ -41,6 +41,7 @@ class GameController(private val activity: Activity) {
     private val gameOverCard: LinearLayout = activity.findViewById(R.id.game_over_card)
     private val tvOverReason: TextView = activity.findViewById(R.id.tv_over_reason)
     private val tvOverScore: TextView = activity.findViewById(R.id.tv_over_score)
+    private val tvOverBest: TextView = activity.findViewById(R.id.tv_over_best)
     private val btnRestart: TextView = activity.findViewById(R.id.btn_restart)
 
     private var hasLaunchedOnce = false
@@ -128,7 +129,8 @@ class GameController(private val activity: Activity) {
             OrbitPhysics.EventType.GAME_OVER -> {
                 sound.playFail()
                 tvOverReason.text = ev.label
-                tvOverScore.text = "SCORE ${ev.score}  •  BEST ${physics.bestScore}"
+                tvOverScore.text = ev.score.toString()
+                tvOverBest.text = physics.bestScore.toString()
                 gameOverCard.alpha = 0f
                 gameOverCard.scaleX = 0.92f
                 gameOverCard.scaleY = 0.92f
